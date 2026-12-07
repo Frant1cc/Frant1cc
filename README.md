@@ -15,6 +15,10 @@
 
 ## Selected projects
 
+### [DeepTutor](https://github.com/HKUDS/DeepTutor) · Maintainer
+
+面向终身学习的开源 AI 辅导平台，提供个性化学习支持。
+
 ### [EvidentLoop](https://github.com/Frant1cc/evident-loop)
 
 证据驱动的可恢复研究 Agent，面向长周期研究任务，支持任务恢复、联网检索、Hybrid RAG 与 MCP 工具扩展。
@@ -34,19 +38,6 @@
 🏆 **TRAE SOLO Hackathon 广州场 · 城市最佳项目奖**
 
 `Vue 3` `Vite` `DeepSeek API` `AI Application`
-
-### [Video Scroll Demo](https://github.com/Frant1cc/video-scroll-demo)
-
-探索滚动输入与视频播放进度联动的交互 Demo。
-
-`TypeScript` `Web Interaction`
-
-## Tech
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cvue%2Cnodejs%2Cexpress&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=js%2Cts%2Cvue%2Cnodejs%2Cexpress&amp;theme=light" alt="JavaScript, TypeScript, Vue, Node.js and Express">
-</picture>
 
 ---
 
