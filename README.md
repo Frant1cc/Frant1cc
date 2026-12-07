@@ -19,6 +19,8 @@
 
 面向终身学习的开源 AI 辅导平台，提供个性化学习支持。
 
+`Python` `FastAPI` `Next.js` `TypeScript` `SQLite` `RAG` `MCP`
+
 ### [EvidentLoop](https://github.com/Frant1cc/evident-loop)
 
 证据驱动的可恢复研究 Agent，面向长周期研究任务，支持任务恢复、联网检索、Hybrid RAG 与 MCP 工具扩展。
